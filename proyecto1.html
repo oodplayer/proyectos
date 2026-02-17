@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>energias renovables - un futuro brillante para tu familia </title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        body{
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+            
+        
+        /*parte de arriba pagina */
+        header{
+        
+            background: linear-gradient(135deg,#4CAF50,#2E7D32);
+            color:white;
+            padding: 1rem 0;
+            text-align: center;
+            box-shadow: 0 4PX 12px  rgba(0, 0, 0, 0,1);
+        }
+        .logo{
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .slogan{
+            font-size: 1.2rem;
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+        nav{
+            background-color: #1B5E20;
+            padding: 1rem;
+        }
+        nav ul{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        nav ul li{
+            margin: 0 1rem;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0 3s;
+        }
+        nav ul li a:hover {
+                color: #81C784;
+        }
+       /*contenido principal de la pagina*/
+        .hero{
+            background-image: url('https://www.bbva.com/wp-content/uploads/2021/03/energía_renovable_apertura-paneles-sostenible-panel-solar-eolica-molinos-medioambiente-150x150.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        
+        }
+        .hero::before{
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0,5);
+        }
+
+        .hero-content{
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            padding: 2rem;
+        }
+        .hero h1{
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0,5);
+
+        }
+
+        .hero p{
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0,5);
+        }
+
+        .btn{
+         display: inline-block;
+         background-color: #4CAF50;
+         color: white;
+         padding: 0.8rem 1.5 rem;
+         border-radius: 4px;
+         text-decoration: none;
+         font-weight: bold;
+         transition: background-color 0.3s;
+        }
+        .btn:hover{
+            background-color: #388E3C;
+        }
+        .tipos-energia{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 3rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .tipo{
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0,1);
+            margin: 1rem;
+            width: 300px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+         .tipo:hover{
+            transform: translateY(-10px);
+        } 
+        .tipo img{
+            width: 100px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .tipo-content{
+            padding: 1.5rem;
+        }
+
+        .tipo h3{
+            color: #2E7D32;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        /*bajada jajajajaj*/
+        footer{
+            background: linear-gradient(135deg, #2E7D32, #1B5E20);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin top: 2rem;
+
+        }
+        .footer-content{
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .footer-section h3{
+            margin-bottom: 1rem;
+            font-size: 1.3 rem;
+            border-bottom: 2px solid #81C784;
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+        .footer-section p, .footer-section a{
+            margin-bottom: 0.5rem;
+            display: block;
+            color: #e0e0e0;
+            text-decoration: none;
+        }
+        .footer-section a:hover{
+            color:white;
+        }
+        .social-icons a{
+            display:inline-block;
+            margin: 0 0.5rem;
+            font-size: 1.5rem;
+            color: white;
+        }
+        .copyright {
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #81C784;
+        }
+</style>
+</head>
+<body>
+    <header>
+        <div class="logo">energias renovables</div>
+        <div class="slogan">potenciando un futuro sostenible</div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Tipos de energia</a></li>
+                <li><a href="#">Beneficios</a></li>
+                <li><a href="#">Proyecto</a></li>
+                <li><a href="#">contactanos</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+ <!--contenido de la pagina ol-->
+
+ <main>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>el futuro es renovable</h1>
+            <p>descubre como las energias limpias estan transformando nuestro mundo </p>
+            <a href="#" class="btn">conoce mas </a>
+        </div>
+    </section>
+
+    <section class="tipos-energia">
+        <h2 style="text-align: center; width: 100%; margin-bottom: 2rem; color: #2E7D32;">Principales fuentes de energia renovable</h2>
+        
+        
+        <article class="tipo">
+            <img src="https://elbiensocial.org/wp-content/uploads/2023/02/american-public-power-association-XGAZzyLzn18-unsplash.jpg">
+            <div class="tipo-content">
+                <h3>energia solar </h3>
+                <p>la energia solar convierte la luz radiente en una de las enrgias mas limpia  y favorables de usar</p>
+            </div>
+        </article>
+
+        <article class="tipo">
+            <img src="https://ichef.bbci.co.uk/ace/ws/640/cpsprodpb/42b9/live/0dd30650-2ff2-11f0-8519-3b5a01ebe413.jpg.webp">
+            <div class="tipo-content">
+                <h3>energia eolica </h3>
+                <p>los aerogeneradores transforma la energia cinetica del viento en energia electrica limpia</p>
+            </div>
+        </article>
+    </section>
+    
+ </main>
+
+    
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>productos - EcoEnergia</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/productos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesone/6.0.0-beta3/css/all.min.css">
+
+</head>
+<body>
+     <header>
+        <div class="logo">EcoEnergia</div>
+        <div class="slogan">soluciones sostenibles para tu hogar</div>
+
+        <nav>
+            <ul>    
+                <li><a href="index.html">Inicio</a></li>
+                 <li><a href="productos.html">Nuestro productos</a></li>
+                 <li><a href="#beneficios">Beneficios</a></li>
+                 <li><a href="#contacto">contacto/a></li>
+                 <li><a href="#" id="carrito-link"><i class="fas fa-shopping-cart"></i><span id="carrito-count">0</span>
+        </ul>
+        </nav>    
+    </header>
+    
+    <main class="productos-main">
+        <h1>nuestros kits de energia renovables</h1>
+        <div class="filtros">
+            <button class="btn-filtro active" data-categoria="todos">Todos</button> 
+             <button class="btn-filtro " data-categoria="solar">solar</button> 
+              <button class="btn-filtro " data-categoria="eolica">eolica</button> 
+               <button class="btn-filtro" data-categoria="hibrida">hibrida</button> 
+        </div>
+
+        <div class="productos-grid">
+            <!-- 1 -->
+             <div class="producto" data-categoria="solar">
+                <img src="https://www.lifesolarenergy.com/wp-content/uploads/2020/10/H46e02286c50d48cfb55e93e3aab2dfbew.jpg"   alt="kit solar basio" width="300" height="200">
+                <h3>kit solar basico 1.5kw</h3>
+                <div class="precio">$1,299,99</div>
+                    <div class="especificaciones">
+                        <p><i class="fas fa-solar-panel"></i>4 paneles 375w</p>
+                        <p><i class="fas fa-battery-full"></i> inversor 1.5w</p>
+                        <p><i class="fas fa-home"></i>para casas pequeñas</p>
+                    </div>
+                    <button class="btn aagregar-carrito" data-id="1">Añadir al carrito</button>
+                    <a href="registro.html?producto=1" class="btn btn-comprar">comprar ahora</a>
+                </div>
+                
+                <!-- 2 -->
+                <div class="producto" data-categoria="solar">
+                <img src="https://cdn.autosolar.co/images/4200455/kit-solar-ongrid-3000w-12800whdia-growatt-thumb.jpg" alt="kit solar medio" width="300" height="200"> 
+                <h3>kit solar intermedio 3kw</h3>
+                <div class="precio">$2,499,99></div>
+                    <div class="especificaciones">
+                        <p><i class="fas fa-solar-panel"></i>8 paneles 375w</p>
+                        <p><i class="fas fa-battery-full"></i> inversor 3w + bateria</p>
+                        <p><i class="fas fa-home"></i>para casas intermedias</p>
+                    </div>
+                    <button class="btn aagregar-carrito" data-id="2">Añadir al carrito</button>
+                    <a href="registro.html?producto=2" class="btn btn-comprar">comprar ahora</a>
+                </div>
+
+                <!-- 3 -->
+                 <div class="producto" data-categoria="eolica">
+                <img src="https://m.media-amazon.com/images/I/51AQA1sDhgL.jpg" alt="turbina-eolica" width="300" height="200">
+                <h3>turbina eolica 1kw</h3>
+                <div class="precio">$1,799,99></div>
+                    <div class="especificaciones">
+                        <p><i class="fas fa-wind"></i>generador 1kw</p>
+                        <p><i class="fas fa-tachometer-alt"></i> velocidad minima 3m/s</p>
+                        <p><i class="fas fa-home"></i>ideal para zonas con bastante viento</p>
+                    </div>
+                    <button class="btn aagregar-carrito" data-id="3">Añadir al carrito</button>
+                    <a href="registro.html?producto=3" class="btn btn-comprar">comprar ahora</a>
+                </div>
+
+                <!-- 4 -->
+                  <div class="producto" data-categoria="hibrida">
+                <img src="https://http2.mlstatic.com/D_NQ_NP_2X_825765-MCO46342102895_062021-F.webp"  alt="kit hibrido" width="300" height="200">
+                <h3>kit hibrido solar-eolico 5kw</h3>
+                <div class="precio">$4,499,99></div>
+                    <div class="especificaciones">
+                        <p><i class="fas fa-solar-panel"></i>10 paneles 400w</p>
+                        <p><i class="fas fa-wind"></i> turbina 2kw</p>
+                        <p><i class="fas fa-home"></i>para casas grandes</p>
+                    </div>
+                    <button class="btn aagregar-carrito" data-id="4">Añadir al carrito</button>
+                    <a href="registro.html?producto=4" class="btn btn-comprar">comprar ahora</a>
+                </div>
+        </div>
+    </main>
+     
+    
+    <footer id="contacto">
+    <div class="footer-content">
+        <h3>EcoEnergia</h3>
+        <p>Lideres en soluciones de energias renovables para hogar y empresas.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2025 EcoEnergia.Todos los derechos de brayan higuita °_°</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/productos.js"></script>
+</body>
+</html>

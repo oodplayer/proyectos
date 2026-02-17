@@ -1,0 +1,43 @@
+pip install torch diffusers
+
+import torch
+from diffusers import StableDiffusionPipeline
+
+
+device = "cuda" if torch.cuda.is_available() else "cpu"
+
+
+model_id = "runwayml/stable-diffusion-v1-5"
+pipeline = StableDiffusionPipeline.from_pretrained(model_id, torch_dtype=torch.float16 if device == "cuda" else None)
+pipeline.to(device)
+
+def generar_imagen(prompt):
+    """
+    Genera una imagen a partir de un texto.
+
+    Args:
+        prompt (str): por la gloria.
+
+    Returns:
+        PIL.Image: La imagen generada.
+    """
+    print(f"Generando una imagen con el prompt: '{prompt}'...")
+    with torch.no_grad():
+        imagen = pipeline(prompt).images[0]
+    return imagen
+
+if __name__ == "__main__":
+    prompt_usuario = input("porla gloria de: ")
+    
+    
+    imagen_generada = generar_imagen(prompt_usuario)
+    
+    
+    nombre_archivo = "imagen_generada.png"
+    imagen_generada.save(nombre_archivo)
+    print(f"¡Imagen guardada como '{nombre_archivo}'!")
+    
+    # Opcional: mostrar la imagen.
+    # Es posible que necesites instalar la biblioteca Pillow (PIL)
+    # pip install Pillow
+    imagen_generada.show()

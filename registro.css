@@ -1,0 +1,155 @@
+/* Estilos específicos para la página de registro */
+.registro-main {
+    padding: 2rem 1rem;
+    background-color: #f9f9f9;
+    min-height: calc(100vh - 150px);
+}
+
+.registro-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+}
+
+.resumen-compra {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    align-self: start;
+}
+
+.resumen-compra h2 {
+    color: #2E7D32;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #E8F5E9;
+}
+
+#resumen-productos {
+    max-height: 300px;
+    overflow-y: auto;
+    margin: 1rem 0;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    padding: 1rem 0;
+}
+
+.resumen-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.resumen-item:last-child {
+    border-bottom: none;
+}
+
+.resumen-total {
+    text-align: right;
+    font-size: 1.2rem;
+    margin: 1rem 0;
+    padding-top: 1rem;
+    border-top: 2px solid #2E7D32;
+}
+
+.resumen-total strong {
+    color: #333;
+}
+
+.formulario-registro {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.formulario-registro h2 {
+    color: #2E7D32;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #E8F5E9;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-group-row {
+    display: flex;
+    gap: 1rem;
+}
+
+.form-group-row .form-group {
+    flex: 1;
+}
+
+.datos-pago {
+    background-color: #f5f5f5;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin: 1.5rem 0;
+}
+
+.aceptar-terminos {
+    display: flex;
+    align-items: center;
+    margin: 2rem 0;
+}
+
+.aceptar-terminos input {
+    width: auto;
+    margin-right: 0.5rem;
+}
+
+.aceptar-terminos label {
+    margin-bottom: 0;
+    font-weight: normal;
+}
+
+.btn-confirmar {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    background-color: #1B5E20;
+}
+
+.btn-confirmar:hover {
+    background-color: #0D4712;
+}
+
+@media (max-width: 768px) {
+    .registro-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-group-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
